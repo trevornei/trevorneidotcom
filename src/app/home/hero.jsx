@@ -32,7 +32,7 @@ export default function Hero() {
         duration: 2,
         delay: 0.4,
         scrambleText: {
-          text: "Developer. Builder. Co-Founder.",
+          text: "Outdoorsman. Traveler. Tinkerer.",
           chars: "110111001001110111001001",
           delimiter: " ",
           speed: 30,
@@ -72,7 +72,7 @@ export default function Hero() {
             Trevor Nei
           </h1>
           <p id="scrmbl-title" className="font-mono text-base text-white/60 md:text-xl">
-            Developer. Builder. Co-Founder.
+            Outdoorsman. Traveler. Tinkerer.
           </p>
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-white/30">
             Missoula, MT
